@@ -16,6 +16,8 @@ Tech Stack
 • Frontend: HTML5, CSS3 (Custom Properties, Grid, Flexbox), Vanilla JavaScript (ES6+)
 • Libraries: Chart.js (v3.8.0), Font Awesome
 
+
+
 Challenges, Bugs & What I Learned
 
 Building this project from scratch involved debugging several real-world JavaScript, DOM, and performance issues:
@@ -44,6 +46,8 @@ Building this project from scratch involved debugging several real-world JavaScr
 
 • The Issue: Initial page load was delayed because Chart.js was render-blocking in the <head> and the full Font Awesome bundle (all.min.css) downloaded unused brand and regular icon fonts.
 • The Fix: Added preconnect hints for the CDN, switched to loading only fontawesome.min.css and solid.min.css, and moved Chart.js to the bottom of <body> so the UI renders immediately.
+
+
 
 How to Run Locally
 
