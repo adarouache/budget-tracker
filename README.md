@@ -1,4 +1,4 @@
-Budget Tracker
+Ahmed's Expense Tracker
 
 A responsive personal finance and expense tracking web application built with vanilla HTML, CSS, and JavaScript. It allows users to log income and expenses, filter transaction history, visualize spending breakdowns with interactive charts, and switch between light and dark themes.
 
@@ -16,11 +16,9 @@ Tech Stack
 • Frontend: HTML5, CSS3 (Custom Properties, Grid, Flexbox), Vanilla JavaScript (ES6+)
 • Libraries: Chart.js (v3.8.0), Font Awesome
 
-
-
 Challenges, Bugs & What I Learned
 
-Building this project from scratch involved debugging several real-world JavaScript, DOM, and configuration issues:
+Building this project from scratch involved debugging several real-world JavaScript, DOM, and performance issues:
 
 1. JavaScript Syntax & Scope Debugging
 
@@ -41,6 +39,11 @@ Building this project from scratch involved debugging several real-world JavaScr
 
 • The Issue: Needed to display percentage breakdowns without cluttering a thin doughnut ring (cutout: '80%'), and ensure Chart.js options were structured properly (fixing casing on responsive: true and placing cutout at the root options level).
 • The Fix: Implemented a custom tooltip.callbacks.label function to dynamically calculate and display both exact currency (£) and percentage values on hover.
+
+5. Performance & Load Time Optimization
+
+• The Issue: Initial page load was delayed because Chart.js was render-blocking in the <head> and the full Font Awesome bundle (all.min.css) downloaded unused brand and regular icon fonts.
+• The Fix: Added preconnect hints for the CDN, switched to loading only fontawesome.min.css and solid.min.css, and moved Chart.js to the bottom of <body> so the UI renders immediately.
 
 How to Run Locally
 
