@@ -16,6 +16,8 @@ Tech Stack
 • Frontend: HTML5, CSS3 (Custom Properties, Grid, Flexbox), Vanilla JavaScript (ES6+)
 • Libraries: Chart.js (v3.8.0), Font Awesome
 
+
+
 Challenges, Bugs & What I Learned
 
 Building this project from scratch involved debugging several real-world JavaScript, DOM, and configuration issues:
